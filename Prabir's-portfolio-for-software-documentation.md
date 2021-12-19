@@ -1,4 +1,4 @@
-Welcome to the Software-documentation_Prabir wiki!
+Welcome to the Software-documentation Prabir wiki!
 # Title of my document
 ## Sub-title
 Here is my documentation.
