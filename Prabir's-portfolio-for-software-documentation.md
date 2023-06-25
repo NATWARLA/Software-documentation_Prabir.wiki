@@ -8,8 +8,9 @@ Welcome to the Software-documentation Prabir wiki!
 ## Sub-title
 Here is my documentation.
 Table 1:-
-| col1 | col2 | col3 |
+| First_name | Middle_name | Last_name |
 --- | --- | ---
+| Prabir | Kumar | Santra |
 
 
 ![My profile  foto](https://github.com/NATWARLA/Software-documentation_Prabir/blob/main/My%20photo.jpg)
