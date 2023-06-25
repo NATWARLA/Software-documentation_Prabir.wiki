@@ -8,4 +8,3 @@ Here you will find samples of my work, which includes software documentation wit
 1. [Title of my document](##Title-of-my-document) 
 
 
-## Title of my document
